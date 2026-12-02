@@ -3,7 +3,7 @@ A Django-based web application for multi-disease prediction (Diabetes, Heart, Pa
  Multi Disease Prediction Web Application  
 
 
-Overview
+Overview:-
 
 The Multi Disease Prediction Web Application is a healthcare-based web platform developed using the Django framework. This application is designed to predict multiple diseases and manage patient records efficiently in a centralized system.
 
@@ -18,7 +18,7 @@ Objective:-
 
 The main objective of this project is to develop an intelligent healthcare system that:
 
-Assists in early disease prediction Reduces manual effort in patient data management Provides a centralized platform for storing and analyzing patient records 🔮 Future Enhancements Add more disease prediction modules Improve UI with advanced design and animations Integrate authentication system (Login/Signup) Deploy on cloud for public access Add data visualization dashboards 
+Assists in early disease prediction Reduces manual effort in patient data management Provides a centralized platform for storing and analyzing patient records  Future Enhancements Add more disease prediction modules Improve UI with advanced design and animations Integrate authentication system (Login/Signup) Deploy on cloud for public access Add data visualization dashboards 
 
 Conclusion:-
 
